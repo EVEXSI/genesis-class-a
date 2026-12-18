@@ -13,5 +13,12 @@
 - IS: verbatim-extracted, cited fragments usable in a challenge response.
 - NOT yet: the per-mineral Net-Import-Reliance percentages (Figure 2 / per-commodity tables extract poorly from the PDF). Next pass: pull the 20 highest-risk commodity pages individually and tabulate NIR% + top import source.
 
+## Second-pass extracts (same session, 2026-12-18)
+- **Tungsten:** US import sources 2021-24: **China 26%**, Germany 14%, Bolivia 8%, Vietnam 8%. US Section 301 tariffs raised to 50% on Chinese tungsten (late 2024); China imposed export controls Feb 2025. China = leading producer, importer, and consumer.
+- **Antimony:** price $9.8/lb (Aug 2024) → $18.10 (Dec 2024, China ban on exports to US) → avg **$25/lb 2025** (2x+ YoY), peak $27.50 (Jun 2025). **Idaho Stibnite groundbreaking Oct 2025 — $80M conditional award, U.S. Department of War; 14 Mt proven+probable reserves**; Stibnite Hill, MT restarted Nov 2025. Stockpile: 700 t potential FY25 acquisitions.
+- **Nickel:** global surplus widening — 98.5 kt (2022) → 170 kt (2023) → 182 kt (2024) → **189 kt (9M 2025)** vs 107 kt same period 2024.
+- **Manganese:** top producers South Africa, Gabon, Ghana, Australia; steel consumption flat 2025. Stockpile FY25 potential disposals: 292 kt met-grade ore, 18 kt HC FeMn, 5 t EMD.
+- **Chromium:** stockpile FY25 potential disposals 21.8 kt ferrochromium.
+
 ## Sources
 pubs.usgs.gov/periodicals/mcs2026/mcs2026-<commodity>.pdf (rare-earths, gallium, graphite, lithium, cobalt, + full-volume text extract)
