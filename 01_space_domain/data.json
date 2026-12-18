@@ -1,0 +1,56 @@
+{
+  "fetched": "2026-12-18T01:19:11.857780+00:00",
+  "source": "https://celestrak.org/pub/satcat.csv",
+  "total_tracked_objects": 71673,
+  "by_object_type": {
+    "DEB": 35969,
+    "PAY": 28641,
+    "R/B": 6945,
+    "UNK": 118
+  },
+  "by_ops_status": {
+    "D": 35946,
+    "+": 17230,
+    "?": 16530,
+    "-": 1513,
+    "P": 415,
+    "B": 24,
+    "X": 14,
+    "S": 1
+  },
+  "active_payloads_top_owners": [
+    [
+      "US",
+      12906
+    ],
+    [
+      "PRC",
+      1620
+    ],
+    [
+      "UK",
+      727
+    ],
+    [
+      "CIS",
+      396
+    ],
+    [
+      "JPN",
+      148
+    ],
+    [
+      "TBD",
+      116
+    ],
+    [
+      "IT",
+      91
+    ],
+    [
+      "FR",
+      77
+    ]
+  ],
+  "debris_share_pct": 50.2
+}
