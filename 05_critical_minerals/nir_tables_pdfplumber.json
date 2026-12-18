@@ -1,0 +1,50 @@
+{
+ "compiled": "2026-12-18T02:15:29.439626+00:00",
+ "results": {
+  "chromium": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "Chromite (ores and concentrates): South Africa, 96%; Turkey, 3%; and other, 1%."
+  },
+  "copper": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "Copper content of blister and anodes: Finland, 88%; Malaysia, 3%; United Kingdom, 3%;"
+  },
+  "germanium": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "1 Germanium metal: China, 41%; Belgium, 27%; Germany, 25%; Russia, 3%; and"
+  },
+  "indium": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "Republic of Korea, 25%; Japan 22%; China,6 12%; Canada, 11%; and other, 30%."
+  },
+  "manganese": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "Manganese ore: Gabon, 64%; South Africa, 24%; Mexico, 12%; and other, <1%."
+  },
+  "nickel": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "Primary nickel: Canada, 44%; Norway, 11%; Australia, 8%; Brazil, 7%; and other, 30%."
+  },
+  "tin": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "Refined tin: Peru, 31%; Bolivia, 27%; Indonesia, 15%; Brazil, 10%; and other, 17%."
+  },
+  "titanium-mineral-concentrates": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "South Africa, 26%; Canada, 16%; Madagascar, 16%; Mozambique, 13%; and other, 29%."
+  },
+  "vanadium": {
+   "years_row": null,
+   "nir_row": null,
+   "import_sources": "Ferrovanadium: Canada, 50%; Austria, 35%; Russia, 6%; Latvia, 4%; and other, 5%."
+  }
+ }
+}
