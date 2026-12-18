@@ -1,0 +1,73 @@
+{
+  "computed": "2026-12-18T01:19:14.237149+00:00",
+  "roots": [
+    "/opt/data/evez",
+    "/opt/data/evident",
+    "/opt/data/artifacts/peace"
+  ],
+  "files_by_extension": {
+    ".mp3": 149,
+    ".wav": 124,
+    ".md": 118,
+    ".py": 51,
+    ".json": 39,
+    ".png": 30,
+    ".txt": 25,
+    ".csv": 18,
+    ".log": 11,
+    ".jsonl": 8,
+    ".html": 7,
+    ".sha256": 5,
+    ".sh": 5,
+    ".mp4": 4,
+    "(none)": 3
+  },
+  "lines_of_code_by_extension": {
+    ".md": 9354,
+    ".py": 9235,
+    ".html": 479,
+    ".sh": 165
+  },
+  "largest_files": [
+    {
+      "path": "/opt/data/evez/evez-x/EVEZ_X.mp4",
+      "bytes": 57164781
+    },
+    {
+      "path": "/opt/data/evez/not-for-sale/evez_not_for_sale.mp4",
+      "bytes": 34777280
+    },
+    {
+      "path": "/opt/data/evez/feral-film/evez_fuck_your_halo.mp4",
+      "bytes": 20005544
+    },
+    {
+      "path": "/opt/data/evez/feral-film/mix.wav",
+      "bytes": 19585978
+    },
+    {
+      "path": "/opt/data/evez/evez-x/mix.wav",
+      "bytes": 11921786
+    },
+    {
+      "path": "/opt/data/evez/not-for-sale/mix.wav",
+      "bytes": 11352650
+    },
+    {
+      "path": "/opt/data/evez/feral-film/evez_fuck_your_halo.mp3",
+      "bytes": 8884288
+    },
+    {
+      "path": "/opt/data/evez/evez-x/asr.wav",
+      "bytes": 8642912
+    },
+    {
+      "path": "/opt/data/evez/not-for-sale/final_asr.wav",
+      "bytes": 8229754
+    },
+    {
+      "path": "/opt/data/evez/not-for-sale/evez_fuck_your_halo.mp4",
+      "bytes": 7864368
+    }
+  ]
+}
