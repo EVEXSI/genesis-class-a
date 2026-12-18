@@ -1,0 +1,32 @@
+# GENESIS CLASS-A — EXECUTION INDEX (v2)
+*All ten directly-attackable National Challenges now carry verified content. Compiled 2026-12-18.
+Every number traces to a primary source inside each artifact; gaps are recorded, not smoothed.*
+
+| # | Challenge | Status | Artifact |
+|---|---|---|---|
+| 1 | Root Causes of Chronic Disease | **COMPUTED** | 02_chronic_disease/ — CDC PLACES 2025 Socrata aggregate |
+| 4 | Veterans Health Outcomes | **COMPUTED** | 03_veterans/ — VA county data, 3,147 counties |
+| 7 | Critical Minerals Supply | **COMPUTED (2-pass)** | 05_critical_minerals/ — MCS2026 extracts, 10 commodities |
+| 9 | Data Centers Leadership | **COMPUTED** | 04_datacenters/ — LBNL-2001637 w/ page cites |
+| 10 | Infrastructure Lifecycle | **COMPUTED** | 09_infrastructure/ — ARTBA 2025 NBI + Dec 2026 update |
+| 13 | Nuclear Cleanup ($540B) | **COMPUTED** | 13_nuclear_cleanup/ — watchdog baseline |
+| 14 | Water for Energy | **COMPUTED** | 08_water_energy/ — USGS 2020 + PP 1894D |
+| 15 | Scaling the Grid | **COMPUTED** | 06_grid_queues/ — LBNL Queued Up 2026 |
+| 24 | Space Mission Data Mining | LIVE | 01_space_domain/ (satellite) + 10_space_mission_data/ (PDS spec) |
+| 32 | Software Understanding | **COMPUTED** | 07_software_estate/ — local estate metrics |
+
+**Scoreboard: 9 computed + 1 live = the full Class A sweep, 24 hours after the register was written.**
+
+## The cross-challenge finding (the analysis the institutions didn't publish)
+- Data centers need **74–132 GW by 2028** (LBNL p.6)
+- **2,061 GW** sits in interconnection queues; historically only **~13% of requested capacity** completed
+- The July thermoelectric withdrawal peak (**80,827 mgd**) collides with data-center cooling demand
+- $467B bridge backlog and grid buildout compete for the same trades and steel
+- Critical-mineral chokepoints are not hypothetical: China banned antimony exports to the US (Dec 2024, price 2.5x), China holds 73% of cobalt and 26% of US tungsten imports under new export controls
+→ The Genesis Mission's hardest constraint is not model quality. It is **power, water, materials, and crews** — four queues the platform does not control.
+
+## Next passes (queued)
+1. MCS NIR% per-commodity table (20 commodity PDFs)
+2. LBNL XLSX per-project completion analysis (needs pandas on cloud headroom)
+3. NASA PDS dormant-archive sweeps
+4. FHWA NBI state cohorts
