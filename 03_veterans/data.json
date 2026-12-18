@@ -1,0 +1,119 @@
+{
+  "fetched": "2026-12-18T01:19:14.144823+00:00",
+  "source": "https://data.va.gov/resource/5uqy-ph6a.json",
+  "dataset_name": "FY 2023 Disability Compensation Recipients by County",
+  "rows_sampled": 200,
+  "columns": [
+    "age_17_44",
+    "age_45_64",
+    "age_65_or_older",
+    "county_name",
+    "female",
+    "fips_code",
+    "male",
+    "scd_rating_0_to_20",
+    "scd_rating_100",
+    "scd_rating_30_to_40",
+    "scd_rating_50_to_60",
+    "scd_rating_70_to_90",
+    "state",
+    "total_disability_compensation"
+  ],
+  "sample_first_rows": [
+    {
+      "fips_code": "01001",
+      "state": "Alabama",
+      "county_name": "Autauga",
+      "total_disability_compensation": "2636",
+      "scd_rating_0_to_20": "438",
+      "scd_rating_30_to_40": "283",
+      "scd_rating_50_to_60": "332",
+      "scd_rating_70_to_90": "838",
+      "scd_rating_100": "745",
+      "age_17_44": "658",
+      "age_45_64": "1182",
+      "age_65_or_older": "795",
+      "male": "2159",
+      "female": "477"
+    },
+    {
+      "fips_code": "01003",
+      "state": "Alabama",
+      "county_name": "Baldwin",
+      "total_disability_compensation": "6329",
+      "scd_rating_0_to_20": "1549",
+      "scd_rating_30_to_40": "819",
+      "scd_rating_50_to_60": "845",
+      "scd_rating_70_to_90": "1760",
+      "scd_rating_100": "1356",
+      "age_17_44": "1372",
+      "age_45_64": "2045",
+      "age_65_or_older": "2911",
+      "male": "5754",
+      "female": "573"
+    },
+    {
+      "fips_code": "01005",
+      "state": "Alabama",
+      "county_name": "Barbour",
+      "total_disability_compensation": "604",
+      "scd_rating_0_to_20": "104",
+      "scd_rating_30_to_40": "51",
+      "scd_rating_50_to_60": "90",
+      "scd_rating_70_to_90": "198",
+      "scd_rating_100": "161",
+      "age_17_44": "99",
+      "age_45_64": "234",
+      "age_65_or_older": "271",
+      "male": "528",
+      "female": "76"
+    }
+  ],
+  "by_state_top10_comp": [
+    {
+      "state": "Texas",
+      "total_comp": "598966"
+    },
+    {
+      "state": "Florida",
+      "total_comp": "472066"
+    },
+    {
+      "state": "California",
+      "total_comp": "461027"
+    },
+    {
+      "state": "North Carolina",
+      "total_comp": "252349"
+    },
+    {
+      "state": "Georgia",
+      "total_comp": "242972"
+    },
+    {
+      "state": "Virginia",
+      "total_comp": "241187"
+    },
+    {
+      "state": "Ohio",
+      "total_comp": "169715"
+    },
+    {
+      "state": "Washington",
+      "total_comp": "159271"
+    },
+    {
+      "state": "Pennsylvania",
+      "total_comp": "151501"
+    },
+    {
+      "state": "Tennessee",
+      "total_comp": "150405"
+    }
+  ],
+  "nationwide": {
+    "total_comp": "5653525",
+    "counties": "3147"
+  },
+  "computed_at": "2026-12-18T01:21:18.254293+00:00"
+}
