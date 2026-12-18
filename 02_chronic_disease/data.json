@@ -1,0 +1,95 @@
+{
+  "national_mean_prevalence_by_measure": [
+    {
+      "measureid": "CHOLSCREEN",
+      "measure": "Cholesterol screening among adults",
+      "mean_value": "84.1780689888400406",
+      "n": "5916"
+    },
+    {
+      "measureid": "CHECKUP",
+      "measure": "Visits to doctor for routine checkup within the past year among adults",
+      "mean_value": "76.2763273588096043",
+      "n": "5916"
+    },
+    {
+      "measureid": "MAMMOUSE",
+      "measure": "Mammography use among women aged 50-74 years",
+      "mean_value": "73.6774173027989822",
+      "n": "6290"
+    },
+    {
+      "measureid": "BPMED",
+      "measure": "Taking medicine to control high blood pressure among adults with high blood pressure",
+      "mean_value": "68.0423233006425431",
+      "n": "5916"
+    },
+    {
+      "measureid": "COLON_SCREEN",
+      "measure": "Colorectal cancer screening among adults aged 45\u201375 years",
+      "mean_value": "60.6642016539440204",
+      "n": "6290"
+    },
+    {
+      "measureid": "DENTAL",
+      "measure": "Visited dentist or dental clinic in the past year among adults",
+      "mean_value": "57.7889949109414758",
+      "n": "6290"
+    },
+    {
+      "measureid": "OBESITY",
+      "measure": "Obesity among adults",
+      "mean_value": "37.5239262766317213",
+      "n": "5916"
+    },
+    {
+      "measureid": "SLEEP",
+      "measure": "Short sleep duration among adults",
+      "mean_value": "36.6636291348600509",
+      "n": "6290"
+    },
+    {
+      "measureid": "BPHIGH",
+      "measure": "High blood pressure among adults",
+      "mean_value": "36.1274602637808590",
+      "n": "5916"
+    },
+    {
+      "measureid": "HIGHCHOL",
+      "measure": "High cholesterol among adults who have ever been screened",
+      "mean_value": "35.0716604666892120",
+      "n": "5916"
+    },
+    {
+      "measureid": "LONELINESS",
+      "measure": "Loneliness among adults",
+      "mean_value": "33.5099130434782609",
+      "n": "4600"
+    },
+    {
+      "measureid": "DISABILITY",
+      "measure": "Any disability among adults",
+      "mean_value": "33.4848156915793033",
+      "n": "5916"
+    },
+    {
+      "measureid": "LPA",
+      "measure": "No leisure-time physical activity among adults",
+      "mean_value": "27.7335136963138316",
+      "n": "5916"
+    },
+    {
+      "measureid": "ARTHRITIS",
+      "measure": "Arthritis among adults",
+      "mean_value": "27.1768684477510991",
+      "n": "5916"
+    },
+    {
+      "measureid": "EMOTIONSPT",
+      "measure": "Lack of social and emotional support among adults",
+      "mean_value": "23.8502826086956522",
+      "n": "4600"
+    }
+  ],
+  "computed_at": "2026-12-18T01:20:11.803861+00:00"
+}
