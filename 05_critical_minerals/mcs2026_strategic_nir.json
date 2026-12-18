@@ -1,0 +1,91 @@
+{
+ "lithium": {
+  "nir": [
+   ">25",
+   ">25",
+   ">50",
+   ">50",
+   ">50"
+  ],
+  "sources": "Import Sources (2021\u201324): Chile, 54%; Argentina, 43%; and other, 3%.",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ },
+ "gallium": {
+  "nir": [
+   "100",
+   "100",
+   "100",
+   "100",
+   "100"
+  ],
+  "sources": "Import Sources (2021\u201324): Metal: Canada, 28%; Japan, 22%; China, 18%; Germany, 16%; and other, 16%.",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ },
+ "antimony": {
+  "nir": [
+   "85",
+   "81",
+   "81",
+   "86",
+   "91"
+  ],
+  "sources": "Import Sources (2021\u20132024): Ore and concentrates: Mexico, 86%; Italy, 9%; and other, 5%. Oxide: China, 66%;",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ },
+ "beryllium": {
+  "nir": [
+   "11",
+   "7"
+  ],
+  "sources": "Import Sources (2021\u201324):1 Kazakhstan, 31%; Latvia, 25%; Japan, 19%; Germany, 5%; and other, 20%.",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ },
+ "molybdenum": {
+  "nir": "Net import reliance5 as a percentage of apparent consumption E E E E E",
+  "sources": "Import Sources (2021\u201324): Ferromolybdenum: Chile, 74%; Republic of Korea, 21%; United Kingdom, 4%; and",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ },
+ "tantalum": {
+  "nir": [
+   "100",
+   "100",
+   "100",
+   "100",
+   "100"
+  ],
+  "sources": "Import Sources (2021\u201324): Tantalum ores and concentrates: Australia, 64%; Congo (Kinshasa), 9%; Mozambique,",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ },
+ "rubidium": {
+  "nir": null,
+  "sources": null,
+  "hdr": "Salient Statistics\u2014United States: Consumption, export, and import data were not "
+ },
+ "cesium": {
+  "nir": null,
+  "sources": null,
+  "hdr": "Salient Statistics\u2014United States: Consumption, import, and export data for cesiu"
+ },
+ "niobium": {
+  "nir": [
+   "100",
+   "100",
+   "100",
+   "100",
+   "100"
+  ],
+  "sources": "Import Sources (2021\u201324): Niobium and tantalum ores and concentrates: Australia, 62%; Congo (Kinshasa), 9%;",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ },
+ "bismuth": {
+  "nir": [
+   "92",
+   "97",
+   "94",
+   "90",
+   "92"
+  ],
+  "sources": "Import Sources (2021\u201324): China,6 56%; Republic of Korea, 22%; Germany, 13%; and other, 9%.",
+  "hdr": "Salient Statistics\u2014United States: 2021 2022 2023 2024 2025e"
+ }
+}
