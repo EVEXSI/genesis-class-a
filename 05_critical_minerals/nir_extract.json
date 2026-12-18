@@ -1,0 +1,51 @@
+{
+ "compiled": "2026-12-18T02:13:57.761994+00:00",
+ "note": "values extracted verbatim from MCS2026 commodity PDF text; rightmost value = 2025",
+ "results": {
+  "chromium": {
+   "nir_values_2021_2025": "",
+   "import_sources": "Chromite \\( ores and concentrates \\): South Africa, 9 Turkey, 3%; and other, 1%",
+   "world_production_snip": "Argus Media group, Argus Non- Ferrous Markets Excludes ferro silicon chromium"
+  },
+  "copper": {
+   "nir_values_2021_2025": "",
+   "import_sources": "Copper content of blister and anodes: Finland, Malaysia, 3%; United Kingdom, 3%; and other, 6 %",
+   "world_production_snip": ""
+  },
+  "germanium": {
+   "nir_values_2021_2025": ">50 >50 >50 >50 >50 Rec",
+   "import_sources": "Germanium metal: China, 41 %; Belgium, %; Germany, 25 %; Russia, %; and other , 4%",
+   "world_production_snip": ""
+  },
+  "indium": {
+   "nir_values_2021_2025": "",
+   "import_sources": "- 2 1 \\226 2 4 \\) : 2 5 22 , 6 1 2 11 % 3 0 %",
+   "world_production_snip": ""
+  },
+  "manganese": {
+   "nir_values_2021_2025": "",
+   "import_sources": "Gabon, 6 %; South Africa, 2 %; Mexico, 1 %; and other, 1%",
+   "world_production_snip": "CRU Group"
+  },
+  "nickel": {
+   "nir_values_2021_2025": "100%. M",
+   "import_sources": "Primary n ickel : Canada, 44 %; Norway, Australia, %; Brazil , %; and other, Nickel containing scrap, including nickel content of stainless steel scrap : Canada, 41 %; Mexico, 27 %; United Kingdom, 9% , and other, Tariff",
+   "world_production_snip": "Cham, Switzerland, Springer, p"
+  },
+  "tin": {
+   "nir_values_2021_2025": "17 000 ton",
+   "import_sources": "Refined tin: Peru, 31 %; Bolivia , 2 7%; Indonesia , Brazil , 10 %; and other, 17 %",
+   "world_production_snip": "S&P Global Platts Metals Week"
+  },
+  "titanium-mineral-concentrates": {
+   "nir_values_2021_2025": "20 21\\22624\\):",
+   "import_sources": "South Africa, %; Canada , 16%; Madagascar , 16 %; Mozambique , 13 %; and other, 29 Tariff : Item Number Normal Trade Relations Synthetic rutile 2614",
+   "world_production_snip": "United States 2, 2,000 Australia 10 ,000 Canada 11 ,000 China ,000 India 5,000 Madagascar ,000 Mozambique NA Norway 37,000 Senegal NA South Africa ,000 Ukraine 5,900 Other countrie"
+  },
+  "vanadium": {
+   "nir_values_2021_2025": "",
+   "import_sources": "Ferrovanadium: Canada, 50 %; Austria, 35 %; Russia, %; Latvia, 4%; and other, %",
+   "world_production_snip": "Argus Media, Argus Non-Ferrous Markets"
+  }
+ }
+}
