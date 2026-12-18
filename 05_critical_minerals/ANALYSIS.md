@@ -7,15 +7,24 @@
 |---|---|---|---|---|---|---|
 | Manganese | 100 | 100 | 100 | 100 | **100%** | Ore: Gabon 64%, South Africa 24%, Mexico 12% |
 | Indium | 100 | 100 | 100 | 100 | **100%** | Korea 25%, Japan 22%, China 12%, Canada 11% |
+| Gallium | 100 | 100 | 100 | 100 | **100%** | Metal: Canada 28%, Japan 22%, China 18%, Germany 16% |
+| Tantalum | 100 | 100 | 100 | 100 | **100%** | Ores: Australia 64%, Congo (Kinshasa) 9%, Mozambique |
+| Niobium | 100 | 100 | 100 | 100 | **100%** | Ores: Australia 62%, Congo (Kinshasa) 9% |
+| Bismuth | 92 | 97 | 94 | 90 | **92%** | China 56%, Republic of Korea 22%, Germany 13% |
+| Antimony | 85 | 81 | 81 | 86 | **91%** ⬆ | Ore: Mexico 86%; Oxide: **China 66%** |
 | Germanium | >50 | >50 | >50 | >50 | **>50%** | Metal: **China 41%**, Belgium 27%, Germany 25%, Russia 3% |
+| Lithium | >25 | >25 | >50 | >50 | **>50%** | Brine/spodumene: Chile 54%, Argentina 43% |
 | Titanium mineral concentrates | 90 | 81 | 86 | 87 | **88%** | South Africa 26%, Canada 16%, Madagascar 16%, Mozambique 13% |
 | Chromium | 76 | 77 | 68 | 77 | **79%** | Chromite: **South Africa 96%**, Turkey 3% |
 | Tin | 80 | 77 | 73 | 75 | **77%** | Refined: Peru 31%, Bolivia 27%, Indonesia 15%, Brazil 10% |
 | Copper | 44 | 41 | 42 | 45 | **57%** ⬆ | Blister/anodes: Finland 88%, Malaysia 3%, UK 3% |
 | Nickel | 38 | 43 | 41 | — | **41%** | Primary: Canada 44%, Norway 11%, Australia 8%, Brazil 7% |
 | Vanadium | 61 | 60 | 55 | 46 | **41%** ⬇ | Ferrovanadium: **Canada 50%**, Austria 35%, Russia 6% |
+| Beryllium | 11 | 7 | E | E | **E** | Kazakhstan 31%, Latvia 25%, Japan 19% |
 | Cobalt (world mined) | — | — | — | — | **DRC 73%**, Indonesia 14% | Congo quota regime 2026-27: 96,600 t/yr |
 | Tungsten (US imports) | — | — | — | — | **China 26%** | + Germany 14%; US tariffs 50%; China export controls Feb 2025 |
+
+*Deepening (pass 5, 2026-12-18): table extended 11 → 18 commodities with the strategic chokepoints the cross-challenge finding turns on — **gallium & antimony** (the two China export-control targets), **lithium** (battery/EV), **tantalum & niobium** (electronics/alloys), **bismuth**. Seven new MCS 2026 commodity PDFs fetched from `pubs.usgs.gov/periodicals/mcs2026/`, NIR + import sources extracted verbatim with pdfplumber (raw: `mcs2026_strategic_nir.json`). Molybdenum (NIR all-E, mostly domestic), rubidium & cesium (no NIR row) were fetched but excluded from the table — recorded, not smoothed.*
 
 ## Findings
 
@@ -24,6 +33,7 @@
 3. **Single-point chokepoints:** chromium is 96% one country (South Africa); germanium is 41% China — the same country running export-control regimes on tungsten and antimony.
 4. **The one bright line:** vanadium NIR fell 61% → 41% — domestic ferrovanadium production is actually working. That's the template the other ten need.
 5. Price behavior corroborates the chokepoints: antimony averaged $25/lb in 2025 (2×+ YoY) after China's export ban; tantalum consumption +58%.
+6. **The China export-control cluster, now quantified (pass 5):** the four commodities Beijing has restricted or dominated are *all* import-reliant, and the new rows put numbers on it — **gallium 100% NIR**, **antimony 91%** (oxide 66% China), **germanium >50%** (41% China), **tungsten 26% of US imports**. Gallium and antimony sit at 100%/91% precisely as the controls bite. The chokepoint is no longer hypothetical; it is measured, commodity by commodity, from USGS's own tables.
 
 ## Earlier verbatim extracts (passes 1-2, same day)
 
@@ -39,10 +49,10 @@
 
 ## Method (reproducible)
 
-- 9 commodity PDFs (pubs.usgs.gov/periodicals/mcs2026/) downloaded to `pdfs/`; text extracted with a
+- Commodity PDFs (pubs.usgs.gov/periodicals/mcs2026/) downloaded to `pdfs/` — 9 in the original pass, **+10 strategic chokepoints in pass 5** (lithium, gallium, antimony, beryllium, molybdenum, tantalum, rubidium, cesium, niobium, bismuth); text extracted with a
   stdlib zlib/TJ-array parser, then positional layout parsing via pdfplumber (`extract_text(layout=True)`),
   NIR rows matched on "Net import reliance". Raw outputs: `nir_extract.json`, `nir_tables_pdfplumber.json`,
-  `nir_layout.json`. Failed slugs recorded: zirconium-and-hafnium / hafnium (404 — commodity split naming unresolved).
+  `nir_layout.json`, `mcs2026_strategic_nir.json` (pass 5). Failed slugs recorded: zirconium-and-hafnium / hafnium / zirconium (404 — commodity split naming unresolved). Molybdenum (NIR all-E), rubidium & cesium (no NIR row) fetched but excluded — recorded, not smoothed.
 - Nothing inferred; every value above is verbatim from the tables.
 
 ## Response routing
