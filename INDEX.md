@@ -12,10 +12,10 @@ Every number traces to a primary source inside each artifact; gaps are recorded,
 | 13 | Nuclear Cleanup ($540B) | **COMPUTED** | 13_nuclear_cleanup/ — watchdog baseline |
 | 14 | Water for Energy | **COMPUTED** | 08_water_energy/ — USGS 2020 + PP 1894D |
 | 15 | Scaling the Grid | **COMPUTED** | 06_grid_queues/ — LBNL Queued Up 2026 |
-| 24 | Space Mission Data Mining | LIVE | 01_space_domain/ (satellite) + 10_space_mission_data/ (PDS spec) |
+| 24 | Space Mission Data Mining | **COMPUTED — PDS census done (pass 4)** | 10_space_mission_data/ — 4,138 PDS collections, dormancy census |
 | 32 | Software Understanding | **COMPUTED** | 07_software_estate/ — local estate metrics |
 
-**Scoreboard: 9 computed + 1 live = full Class A sweep; minerals NIR table completed on pass 3.**
+**Scoreboard: 10/10 COMPUTED — FULL CLASS-A SWEEP COMPLETE (2026-12-18, pass 4: PDS dormant-archive census; minerals NIR on pass 3; LBNL on pass 2).**
 
 ## The cross-challenge finding (the analysis the institutions didn't publish)
 - Data centers need **74–132 GW by 2028** (LBNL p.6)
@@ -28,5 +28,5 @@ Every number traces to a primary source inside each artifact; gaps are recorded,
 ## Next passes (queued — capacity-gated on this box; run when headroom allows)
 1. MCS NIR% per-commodity table (20 commodity PDFs) — needs pdfplumber (not installed here)
 2. ~~LBNL XLSX per-project completion analysis~~ — **DONE 2026-12-18 (PASS 2, openpyxl read-only stream; starvation ratio 14.4 GW withdrawn : 1 GW built, IR→IA median 13.3→44.8 mo; see 06_grid_queues/ANALYSIS.md)**
-3. NASA PDS dormant-archive sweeps — pushes #24 Space Mission Data Mining LIVE→COMPUTED (would complete 10/10 sweep)
+3. ~~NASA PDS dormant-archive sweeps~~ — **DONE 2026-12-18 (pass 4): 4,138 collections censused; 28.2% >5y untouched, 352 (8.5%) >10y; PDS_RMS: all 329 collections >25y. See 10_space_mission_data/ANALYSIS.md.**
 4. FHWA NBI state cohorts (age/condition by state, replacement-age deciles) — raw NBI fetch is heavy; FHWA page fetch timed out on this box 2026-12-18, needs a cloud-headroom job or a lighter NBI summary source
