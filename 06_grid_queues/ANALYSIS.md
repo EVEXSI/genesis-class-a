@@ -47,3 +47,33 @@ ERCOT 225 requests pending · MISO 108 · SPP 93 · CAISO 72 — the wait is nat
 
 ### The analysis
 The grid challenge is not a generation-shortage problem — it is a **completion-machinery problem**: 2,061 GW of already-requested capacity, 44.8-month median agreement times, and a 14.4:1 withdraw-to-build ratio mean the system destroys requested capacity faster than it delivers it. Genesis Challenge #15's "20-100x faster decisions" target is aimed at exactly this. Any data-center buildout (Challenge #9: 74-132 GW by 2028) that assumes queue-arrival speeds will miss its window by years.
+
+
+---
+## PASS 3 — End-to-end build time: request → commercial operation (2026-12-18)
+
+Source: LBNL data file sheets 34 (IA to COD) + 37 (IR to COD) + 28 (IR to WD, 10,692 withdrawn projects parsed). Raw: lbnl_sheets2.json.
+
+### Median months, interconnection request → commercial operation
+| In-service year | Median | p75 |
+|---|---|---|
+| 2005 | 17.7 | 42.3 |
+| 2010 | 33.5 | 50.5 |
+| 2015 | 37.8 | 62.3 |
+| 2020 | 46.1 | 56.3 |
+| 2022 | 55.2 | 71.3 |
+| 2024 | **62.7** | 80.3 |
+| 2025 | **60.8 (mean 62.4)** | **86.1 (~7.2 years)** |
+
+End-to-end build time has **more than tripled since 2005** (17.7 → 60.8 months median) and is still rising.
+
+### Even after signing, building is slow
+Median IA→COD (construction phase alone): **33.5 months in 2024** (p75 48.2). The queue is only half the delay — construction/interconnection build itself runs ~2.8 years median.
+
+### The complete pipeline collision (Challenges #15 + #9 + #10)
+- Median project timeline for a plant entering service in 2025: **~75.5 months (~6.3 years)** request-to-operation; p75 ≈ **116 months (~9.7 years)**.
+- Data centers need 74-132 GW by 2028 → projects starting in 2026 enter service median **~2032**.
+- Conclusion: the 2028 AI-power window cannot be served by normal queue timelines. It will be served by behind-the-meter gas/backup (pollution + cost) or missed. This is the single most actionable finding of the Genesis Class-A sweep.
+
+### Pass 4 footnote — time-to-death (sheet 28, box-plot data)
+Median duration from request to withdrawal for the **2025 withdrawal cohort: ~31.5 months (~2.6 years)** — death arrives *faster* than an interconnection agreement (44.8 mo median). Parsing caveat recorded: sheet 28 is a three-panel box-plot layout (A/B/C side-by-side); the 31.5 figure is the all-regions 2025 row, cross-checked against the by-region panel. Full raw rows preserved in lbnl_sheets2.json for a layout-exact re-parse.
