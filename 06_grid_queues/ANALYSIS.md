@@ -18,3 +18,32 @@ Needs pandas/openpyxl — queued as the first cloud-hardware job when headroom a
 
 ## Source
 emp.lbl.gov/queues (Queued Up 2026 Edition PDF + data file)
+
+
+---
+## PASS 2 — Per-project dataset analysis (LBNL data file thru-2025; extracted 2026-12-18)
+
+Source: LBNL_Ix_Queue_Data_File_thru2025.xlsx (41 sheets; pre-computed analysis sheets parsed directly: 06, 21-25, 29, 31). Raw extract: lbnl_sheets.json.
+
+### The starvation ratio
+- Active queue: **2,290 GW (2024) → +603 GW new requests → 2,061 GW (2025)**
+- **756.3 GW was withdrawn in 2025 while only 52.5 GW reached operation** — **14.4 GW withdrawn for every 1 GW built.**
+- 113.7→137.2 GW sitting "suspended".
+
+### Queue-to-agreement duration has TRIPLED
+Median months from interconnection request to signed agreement: **13.3 (2004) → 32.6 (2020) → 44.8 (2025)**; p75 in 2025 = **60.0 months (5 years)**. Mean 2025 = 42.2 months (n=498).
+
+### Who dies in queues (2000-2020 cohorts, capacity MW)
+| Tech | Active | Operational | Withdrawn | Withdrawn share of ever-requested |
+|---|---|---|---|---|
+| Battery | 36,219 | 9,262 | **86,478** | 64% of all battery MW ever requested died |
+| Solar | 121,264 | 77,681 | 497,586 | 6,224 withdrawn vs 1,150 operational (projects) |
+| Wind | 51,417 | 136,842 | 679,696 | 3,928 vs 1,070 |
+| Gas | 22,574 | 143,175 | 669,742 | completes well by capacity; dies by count (1,745 vs 814) |
+| Nuclear | 3,109 | 12,540 | 52,837 | 63 vs 94 |
+
+### By region (median IR→IA months, 2025)
+ERCOT 225 requests pending · MISO 108 · SPP 93 · CAISO 72 — the wait is national, worst in Texas (volume) and CAISO (duration 72 projects in 2025 cohort).
+
+### The analysis
+The grid challenge is not a generation-shortage problem — it is a **completion-machinery problem**: 2,061 GW of already-requested capacity, 44.8-month median agreement times, and a 14.4:1 withdraw-to-build ratio mean the system destroys requested capacity faster than it delivers it. Genesis Challenge #15's "20-100x faster decisions" target is aimed at exactly this. Any data-center buildout (Challenge #9: 74-132 GW by 2028) that assumes queue-arrival speeds will miss its window by years.
