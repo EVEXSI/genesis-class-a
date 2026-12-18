@@ -25,8 +25,8 @@ Every number traces to a primary source inside each artifact; gaps are recorded,
 - Critical-mineral chokepoints are not hypothetical: China banned antimony exports to the US (Dec 2024, price 2.5x), China holds 73% of cobalt and 26% of US tungsten imports under new export controls
 → The Genesis Mission's hardest constraint is not model quality. It is **power, water, materials, and crews** — four queues the platform does not control.
 
-## Next passes (queued)
-1. MCS NIR% per-commodity table (20 commodity PDFs)
-2. LBNL XLSX per-project completion analysis (needs pandas on cloud headroom)
-3. NASA PDS dormant-archive sweeps
-4. FHWA NBI state cohorts
+## Next passes (queued — capacity-gated on this box; run when headroom allows)
+1. MCS NIR% per-commodity table (20 commodity PDFs) — needs pdfplumber (not installed here)
+2. ~~LBNL XLSX per-project completion analysis~~ — **DONE 2026-12-18 (PASS 2, openpyxl read-only stream; starvation ratio 14.4 GW withdrawn : 1 GW built, IR→IA median 13.3→44.8 mo; see 06_grid_queues/ANALYSIS.md)**
+3. NASA PDS dormant-archive sweeps — pushes #24 Space Mission Data Mining LIVE→COMPUTED (would complete 10/10 sweep)
+4. FHWA NBI state cohorts (age/condition by state, replacement-age deciles) — raw NBI fetch is heavy; FHWA page fetch timed out on this box 2026-12-18, needs a cloud-headroom job or a lighter NBI summary source
