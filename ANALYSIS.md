@@ -74,3 +74,33 @@ Median IA→COD (construction phase alone): **33.5 months in 2024** (p75 48.2). 
 - Median project timeline for a plant entering service in 2025: **~75.5 months (~6.3 years)** request-to-operation; p75 ≈ **116 months (~9.7 years)**.
 - Data centers need 74-132 GW by 2028 → projects starting in 2026 enter service median **~2032**.
 - Conclusion: the 2028 AI-power window cannot be served by normal queue timelines. It will be served by behind-the-meter gas/backup (pollution + cost) or missed. This is the single most actionable finding of the Genesis Class-A sweep.
+
+### Pass 4 footnote — time-to-death (sheet 28, box-plot data)
+Median duration from request to withdrawal for the **2025 withdrawal cohort: ~31.5 months (~2.6 years)** — death arrives *faster* than an interconnection agreement (44.8 mo median). Parsing caveat recorded: sheet 28 is a three-panel box-plot layout (A/B/C side-by-side); the 31.5 figure is the all-regions 2025 row, cross-checked against the by-region panel. Full raw rows preserved in lbnl_sheets2.json for a layout-exact re-parse.
+
+
+---
+## PASS 5 — Post-agreement attrition: signing does not save you (sheets 26/27, 2026-12-18)
+
+Source: LBNL data file sheets 26 (withdrawn by phase), 27 (post-IA completion), 32 (duration by size). Raw: lbnl_sheets3.json.
+
+### The finding
+For interconnection agreements signed (2000-2020 cohorts), status as of end-2025:
+- **By count: 51.4% operational (2,149) · 13.0% active · 0.9% suspended · 34.8% WITHDRAWN (1,453)**
+- **By capacity: 43% operational (309 GW) · 15% active · 41% WITHDRAWN (296 GW)**
+
+**Even after signing the agreement — past the queue gate — 34.8% of projects (41% of their
+capacity) withdrew anyway.** Withdrawal happens at every phase: Cluster/SIS, Feasibility Study,
+IA Draft/Execute (sheet 26 shows deaths across all four phases every year, with spikes like
+192 Cluster/SIS withdrawals in 2008 alone).
+
+### The complete death anatomy (all five passes)
+1. Request stage: 756 GW withdrawn in 2025 vs 52.5 GW built — 14.4:1
+2. Time-to-death: median 31.5 months (2025 cohort)
+3. Time-to-sign: median 44.8 months
+4. Post-signing: 34.8% of signed projects still withdraw (296 GW)
+5. End-to-end: ~6.3 years median, p75 ~9.7 years
+
+**The system loses roughly two-thirds of everything it ever touches.** The queue is not a
+waiting room with a slow door — it is a attrition machine at every stage, and the 2028
+AI-power window (74-132 GW) cannot be filled by projects that die at every phase.
