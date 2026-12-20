@@ -8,7 +8,7 @@ Every number traces to a primary source inside each artifact; gaps are recorded,
 | 4 | Veterans Health Outcomes | **COMPUTED** | 03_veterans/ — VA county data, 3,147 counties |
 | 7 | Critical Minerals Supply | **COMPLETE — NIR table 18 commodities (pass 5)** | 05_critical_minerals/ — 18 commodities, 2021-25 NIR + import sources; strategic chokepoints (gallium/antimony/lithium/tantalum/niobium/bismuth/beryllium) added pass 5 |
 | 9 | Data Centers Leadership | **COMPUTED** | 04_datacenters/ — LBNL-2001637 w/ page cites |
-| 10 | Infrastructure Lifecycle | **COMPUTED** | 09_infrastructure/ — ARTBA 2025 NBI + Dec 2026 update |
+| 10 | Infrastructure Lifecycle | **COMPLETE — state/vintage/condition cohorts** | 09_infrastructure/ — 2025 FHWA/BTS snapshot + proposed replacement deciles |
 | 13 | Nuclear Cleanup ($540B) | **COMPUTED** | 13_nuclear_cleanup/ — watchdog baseline |
 | 14 | Water for Energy | **COMPUTED** | 08_water_energy/ — USGS 2020 + PP 1894D |
 | 15 | Scaling the Grid | **COMPUTED** | 06_grid_queues/ — LBNL Queued Up 2026 |
@@ -29,4 +29,5 @@ Every number traces to a primary source inside each artifact; gaps are recorded,
 1. ~~MCS NIR% per-commodity table~~ — **DONE 2026-12-18 (pass 5): deepened 11→18 commodities with the strategic chokepoints (gallium/antimony/lithium/tantalum/niobium/bismuth/beryllium); pdfplumber was available after all; MCS 2026 source PDFs published. Quantified the China export-control cluster: gallium 100% NIR, antimony 91%, germanium >50% (41% China), tungsten 26% of imports.**
 2. ~~LBNL XLSX per-project completion analysis~~ — **DONE 2026-12-18 (PASS 2, openpyxl read-only stream; starvation ratio 14.4 GW withdrawn : 1 GW built, IR→IA median 13.3→44.8 mo; see 06_grid_queues/ANALYSIS.md)**
 3. ~~NASA PDS dormant-archive sweeps~~ — **DONE 2026-12-18 (pass 4): 4,138 collections censused; 28.2% >5y untouched, 352 (8.5%) >10y; PDS_RMS: all 329 collections >25y. See 10_space_mission_data/ANALYSIS.md.**
-4. FHWA NBI state cohorts (age/condition by state, replacement-age deciles) — raw NBI fetch is heavy; FHWA page fetch timed out on this box 2026-12-18, needs a cloud-headroom job or a lighter NBI summary source
+4. ~~FHWA NBI state cohorts~~ — **DONE 2026-12-19 (MST):** 624,193 records across 53 jurisdictions; condition by construction decade and 74,473 Item 75A proposed replacements by national vintage decile.
+5. LBNL deeper cuts — parse sheets 31/34/37.
