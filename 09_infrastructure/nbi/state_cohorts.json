@@ -1,0 +1,485 @@
+{
+ "source": "https://raw.githubusercontent.com/mehmetsean/bridgeplan/main/examples/panel_sample.csv (NBI panel sample, 22,417 obs)",
+ "gate_note": "FHWA NBI raw ZIPs unreachable from this box (fhwa.dot.gov HTTP 000, all paths); data.transportation.gov Socrata non-tabular (410); Wayback offline. This panel = published NBI-analysis sample: 52 jurisdictions, obs years 2000-2025, bridges only (culverts excluded). SAMPLE-BASED: median 364 obs/state \u2014 directional, not census.",
+ "obs_year": 2025,
+ "national_gradient_rating_median_age": {
+  "0": {
+   "n": 33,
+   "median_age": 71,
+   "p75_age": 104
+  },
+  "1": {
+   "n": 21,
+   "median_age": 85,
+   "p75_age": 149
+  },
+  "2": {
+   "n": 146,
+   "median_age": 72,
+   "p75_age": 98
+  },
+  "3": {
+   "n": 487,
+   "median_age": 77,
+   "p75_age": 93
+  },
+  "4": {
+   "n": 1480,
+   "median_age": 71,
+   "p75_age": 90
+  },
+  "5": {
+   "n": 3397,
+   "median_age": 65,
+   "p75_age": 86
+  },
+  "6": {
+   "n": 4871,
+   "median_age": 59,
+   "p75_age": 68
+  },
+  "7": {
+   "n": 5107,
+   "median_age": 41,
+   "p75_age": 58
+  },
+  "8": {
+   "n": 1875,
+   "median_age": 30,
+   "p75_age": 42
+  },
+  "9": {
+   "n": 520,
+   "median_age": 25,
+   "p75_age": 30
+  }
+ },
+ "build_decade_poor_share": {
+  "1900": {
+   "n": 348,
+   "poor": 135,
+   "poor_share": 38.8
+  },
+  "1910": {
+   "n": 228,
+   "poor": 93,
+   "poor_share": 40.8
+  },
+  "1920": {
+   "n": 513,
+   "poor": 151,
+   "poor_share": 29.4
+  },
+  "1930": {
+   "n": 1368,
+   "poor": 325,
+   "poor_share": 23.8
+  },
+  "1940": {
+   "n": 832,
+   "poor": 275,
+   "poor_share": 33.1
+  },
+  "1950": {
+   "n": 1993,
+   "poor": 357,
+   "poor_share": 17.9
+  },
+  "1960": {
+   "n": 3538,
+   "poor": 446,
+   "poor_share": 12.6
+  },
+  "1970": {
+   "n": 2615,
+   "poor": 249,
+   "poor_share": 9.5
+  },
+  "1980": {
+   "n": 2091,
+   "poor": 98,
+   "poor_share": 4.7
+  },
+  "1990": {
+   "n": 2134,
+   "poor": 15,
+   "poor_share": 0.7
+  },
+  "2000": {
+   "n": 1606,
+   "poor": 11,
+   "poor_share": 0.7
+  },
+  "2010": {
+   "n": 585,
+   "poor": 0,
+   "poor_share": 0.0
+  }
+ },
+ "per_state": {
+  "014": {
+   "n": 448,
+   "poor_share": 12.7,
+   "median_age": 57,
+   "p75_age": 65,
+   "worst_decade": "1930s"
+  },
+  "020": {
+   "n": 100,
+   "poor_share": 15.0,
+   "median_age": 50,
+   "p75_age": 60,
+   "worst_decade": "1970s"
+  },
+  "049": {
+   "n": 132,
+   "poor_share": 3.0,
+   "median_age": 53,
+   "p75_age": 65,
+   "worst_decade": "1960s"
+  },
+  "056": {
+   "n": 389,
+   "poor_share": 9.5,
+   "median_age": 53,
+   "p75_age": 68,
+   "worst_decade": "1920s"
+  },
+  "069": {
+   "n": 736,
+   "poor_share": 15.9,
+   "median_age": 60,
+   "p75_age": 73,
+   "worst_decade": "1930s"
+  },
+  "088": {
+   "n": 323,
+   "poor_share": 6.2,
+   "median_age": 45,
+   "p75_age": 66,
+   "worst_decade": "1960s"
+  },
+  "091": {
+   "n": 149,
+   "poor_share": 10.7,
+   "median_age": 45,
+   "p75_age": 65,
+   "worst_decade": "2000s"
+  },
+  "103": {
+   "n": 2,
+   "poor_share": 0.0,
+   "median_age": 3,
+   "p75_age": 3,
+   "worst_decade": null
+  },
+  "124": {
+   "n": 346,
+   "poor_share": 1.2,
+   "median_age": 45,
+   "p75_age": 55,
+   "worst_decade": "1950s"
+  },
+  "134": {
+   "n": 416,
+   "poor_share": 8.9,
+   "median_age": 57,
+   "p75_age": 66,
+   "worst_decade": "1970s"
+  },
+  "159": {
+   "n": 50,
+   "poor_share": 8.0,
+   "median_age": 64,
+   "p75_age": 84,
+   "worst_decade": "1960s"
+  },
+  "160": {
+   "n": 150,
+   "poor_share": 0.7,
+   "median_age": 57,
+   "p75_age": 63,
+   "worst_decade": "1960s"
+  },
+  "175": {
+   "n": 724,
+   "poor_share": 15.7,
+   "median_age": 56,
+   "p75_age": 68,
+   "worst_decade": "1920s"
+  },
+  "185": {
+   "n": 646,
+   "poor_share": 4.2,
+   "median_age": 46,
+   "p75_age": 61,
+   "worst_decade": "1950s"
+  },
+  "197": {
+   "n": 681,
+   "poor_share": 28.8,
+   "median_age": 60,
+   "p75_age": 85,
+   "worst_decade": "1930s"
+  },
+  "207": {
+   "n": 629,
+   "poor_share": 7.2,
+   "median_age": 53,
+   "p75_age": 77,
+   "worst_decade": "1950s"
+  },
+  "214": {
+   "n": 394,
+   "poor_share": 7.6,
+   "median_age": 55,
+   "p75_age": 65,
+   "worst_decade": "1940s"
+  },
+  "226": {
+   "n": 333,
+   "poor_share": 13.2,
+   "median_age": 50,
+   "p75_age": 60,
+   "worst_decade": "1960s"
+  },
+  "231": {
+   "n": 87,
+   "poor_share": 0.0,
+   "median_age": 67,
+   "p75_age": 93,
+   "worst_decade": "1920s"
+  },
+  "243": {
+   "n": 210,
+   "poor_share": 5.7,
+   "median_age": 51,
+   "p75_age": 68,
+   "worst_decade": "1950s"
+  },
+  "251": {
+   "n": 125,
+   "poor_share": 4.8,
+   "median_age": 68,
+   "p75_age": 94,
+   "worst_decade": "1900s"
+  },
+  "265": {
+   "n": 329,
+   "poor_share": 18.8,
+   "median_age": 63,
+   "p75_age": 67,
+   "worst_decade": "1930s"
+  },
+  "275": {
+   "n": 316,
+   "poor_share": 12.7,
+   "median_age": 50,
+   "p75_age": 60,
+   "worst_decade": "1960s"
+  },
+  "284": {
+   "n": 563,
+   "poor_share": 22.6,
+   "median_age": 44,
+   "p75_age": 58,
+   "worst_decade": "1940s"
+  },
+  "297": {
+   "n": 673,
+   "poor_share": 17.8,
+   "median_age": 43,
+   "p75_age": 80,
+   "worst_decade": "1920s"
+  },
+  "308": {
+   "n": 203,
+   "poor_share": 15.8,
+   "median_age": 55,
+   "p75_age": 80,
+   "worst_decade": "1950s"
+  },
+  "317": {
+   "n": 477,
+   "poor_share": 8.8,
+   "median_age": 56,
+   "p75_age": 86,
+   "worst_decade": "1930s"
+  },
+  "329": {
+   "n": 24,
+   "poor_share": 0.0,
+   "median_age": 28,
+   "p75_age": 54,
+   "worst_decade": null
+  },
+  "331": {
+   "n": 127,
+   "poor_share": 26.8,
+   "median_age": 63,
+   "p75_age": 85,
+   "worst_decade": "1940s"
+  },
+  "342": {
+   "n": 247,
+   "poor_share": 17.4,
+   "median_age": 72,
+   "p75_age": 92,
+   "worst_decade": "1930s"
+  },
+  "356": {
+   "n": 85,
+   "poor_share": 20.0,
+   "median_age": 55,
+   "p75_age": 64,
+   "worst_decade": "1970s"
+  },
+  "362": {
+   "n": 466,
+   "poor_share": 12.2,
+   "median_age": 66,
+   "p75_age": 88,
+   "worst_decade": "1910s"
+  },
+  "374": {
+   "n": 381,
+   "poor_share": 12.1,
+   "median_age": 51,
+   "p75_age": 70,
+   "worst_decade": "1950s"
+  },
+  "388": {
+   "n": 103,
+   "poor_share": 7.8,
+   "median_age": 46,
+   "p75_age": 60,
+   "worst_decade": "1960s"
+  },
+  "395": {
+   "n": 1648,
+   "poor_share": 5.5,
+   "median_age": 55,
+   "p75_age": 63,
+   "worst_decade": "1910s"
+  },
+  "406": {
+   "n": 517,
+   "poor_share": 23.6,
+   "median_age": 61,
+   "p75_age": 85,
+   "worst_decade": "1940s"
+  },
+  "410": {
+   "n": 314,
+   "poor_share": 7.6,
+   "median_age": 57,
+   "p75_age": 64,
+   "worst_decade": "1950s"
+  },
+  "423": {
+   "n": 835,
+   "poor_share": 20.5,
+   "median_age": 62,
+   "p75_age": 86,
+   "worst_decade": "1900s"
+  },
+  "441": {
+   "n": 4,
+   "poor_share": 0.0,
+   "median_age": 28,
+   "p75_age": 28,
+   "worst_decade": null
+  },
+  "454": {
+   "n": 331,
+   "poor_share": 19.3,
+   "median_age": 58,
+   "p75_age": 65,
+   "worst_decade": "1940s"
+  },
+  "468": {
+   "n": 228,
+   "poor_share": 28.9,
+   "median_age": 65,
+   "p75_age": 89,
+   "worst_decade": "1950s"
+  },
+  "474": {
+   "n": 509,
+   "poor_share": 10.8,
+   "median_age": 50,
+   "p75_age": 66,
+   "worst_decade": "1930s"
+  },
+  "486": {
+   "n": 1100,
+   "poor_share": 4.2,
+   "median_age": 48,
+   "p75_age": 64,
+   "worst_decade": "1940s"
+  },
+  "498": {
+   "n": 71,
+   "poor_share": 2.8,
+   "median_age": 60,
+   "p75_age": 62,
+   "worst_decade": "1960s"
+  },
+  "501": {
+   "n": 75,
+   "poor_share": 9.3,
+   "median_age": 52,
+   "p75_age": 88,
+   "worst_decade": "1910s"
+  },
+  "513": {
+   "n": 368,
+   "poor_share": 9.0,
+   "median_age": 55,
+   "p75_age": 76,
+   "worst_decade": "1940s"
+  },
+  "530": {
+   "n": 185,
+   "poor_share": 10.3,
+   "median_age": 53,
+   "p75_age": 64,
+   "worst_decade": "1950s"
+  },
+  "543": {
+   "n": 202,
+   "poor_share": 10.4,
+   "median_age": 52,
+   "p75_age": 98,
+   "worst_decade": "1910s"
+  },
+  "555": {
+   "n": 340,
+   "poor_share": 7.1,
+   "median_age": 42,
+   "p75_age": 55,
+   "worst_decade": "1960s"
+  },
+  "560": {
+   "n": 4,
+   "poor_share": 0.0,
+   "median_age": 49,
+   "p75_age": 49,
+   "worst_decade": null
+  },
+  "568": {
+   "n": 92,
+   "poor_share": 6.5,
+   "median_age": 58,
+   "p75_age": 64,
+   "worst_decade": "1960s"
+  },
+  "721": {
+   "n": 50,
+   "poor_share": 4.0,
+   "median_age": 67,
+   "p75_age": 86,
+   "worst_decade": null
+  }
+ }
+}
