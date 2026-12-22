@@ -30,4 +30,4 @@ Every number traces to a primary source inside each artifact; gaps are recorded,
 2. ~~LBNL XLSX per-project completion analysis~~ — **DONE 2026-12-18 (PASS 2, openpyxl read-only stream; starvation ratio 14.4 GW withdrawn : 1 GW built, IR→IA median 13.3→44.8 mo; see 06_grid_queues/ANALYSIS.md)**
 3. ~~NASA PDS dormant-archive sweeps~~ — **DONE 2026-12-18 (pass 4): 4,138 collections censused; 28.2% >5y untouched, 352 (8.5%) >10y; PDS_RMS: all 329 collections >25y. See 10_space_mission_data/ANALYSIS.md.**
 4. ~~FHWA NBI state cohorts~~ — **DONE 2026-12-19 (MST):** 624,193 records across 53 jurisdictions; condition by construction decade and 74,473 Item 75A proposed replacements by national vintage decile.
-5. LBNL deeper cuts — parse sheets 31/34/37.
+5. ~~LBNL deeper cuts — parse sheets 31/34/37~~ — **DONE 2026-12-21 (pass 6): all 7 remaining duration variants parsed (sheets 30/33/35/36/38/39/40). 2025 end-to-end by region: CAISO 109.6 mo median vs ERCOT 48.0; by type: Solar+Battery 85.4 / Wind 85.2 vs Gas 40.9; ERIS 50.1 vs ERCOT 20.1 mo to sign; size penalty <5 MW 20.2 → 200+ MW 58.4 mo. See 06_grid_queues/ANALYSIS.md pass 6.**
