@@ -73,3 +73,17 @@ This is a **0.25% deterministic hash sample** of the NBI (median 364 observation
 
 - Sample: `https://raw.githubusercontent.com/mehmetsean/bridgeplan/main/examples/panel_sample.csv` (sha256 in that repo's `manifest.json`; retrieved 2026-12-18)
 - Script logic: load CSV → drop `culvert==1` and non-numeric `rating`/`year_built` → age = 2025 − `year_built` → poor = `rating ≤ 4` → group by `year_built` decade and rating. Machine-readable output: `state_cohorts.json` (this directory).
+
+## Cross-validation against the full census (added 2026-12-23 — supersedes two claims above)
+
+The sibling full-census pass (top-level `09_infrastructure/`, BTS NTAD FeatureServer, official NBI distribution, **624,193 bridges, June 20 2025 snapshot**) permits direct cross-validation. Results:
+
+**1. Unit-of-analysis correction.** The cohort table above counts inspection **records** (17,937), not unique bridges (1,814). Re-derived per unique bridge (last inspection, rating ≤ 4), the sample's decade rates shift materially.
+
+**2. WWII-era quality dip — WITHDRAWN.** The record-level table shows 1940s (33.1%) > 1930s (23.8%); per unique bridge it inverts to 1940s 36.5% < 1930s 37.2% — and the full census agrees: **1940s 13.8% poor < 1930s 15.2%**. Census year-level rates (queried 2026-12-23 from the NTAD FeatureServer, `YEAR_BUILT_027` × `BRIDGE_CONDITION`) show war years 1942–45 at 14.3% weighted vs post-war 1946–49 at 10.9%, but pre-war 1936–41 at 14.6% — no decade-scale dip. The apparent 1945 elevation (18.5%) coincides with the 5-year-mark years (1930 20.4%, 1935 20.3%, 1940 18.1%, 1950 14.9% — all elevated), consistent with approximate-year coding, not wartime construction quality. **The WWII-dip claim was a record-mix artifact of this panel and should not be cited.**
+
+**3. Pre-1950 overrepresentation among the poor — CONFIRMED.** Census: pre-1950 bridges are **13.9% of stock but 37.1% of poor (2.7×)**; this sample: 18.3% / 45.2% (2.5×). Direction and order replicate.
+
+**4. Replacement-age signal — revised.** Census year-level rates put the 25%-poor crossing between the 1920s (20.7%) and 1910s (32.9%) cohorts — a structural reckoning around **age 100–110**, not ~85. The 85 figure was panel-specific (overall last-inspection poor rate 15.4% here vs census 6.7%; the panel over-samples old, deteriorating structures).
+
+All absolute levels above are panel-specific; treat cohort *shares and ordering* as the transferable findings, with the census as the citable source of record.
