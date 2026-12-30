@@ -1,48 +1,27 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
-# #24 NASA PDS — DORMANT-ARCHIVE CENSUS (pass 4, completes the 10/10 Class-A sweep)
-**Fetched 2026-12-18T07:24:41Z · source `pds.nasa.gov/api/search/1` q=(product_class eq "Product_Collection") · all 4,138 collections, single fetch, zero gaps**
+# #24 NASA PDS collection census — timestamp correction (pass 8)
 
-## Method (a stranger can rerun this)
-`curl -sL -A <browser-UA> "https://pds.nasa.gov/api/search/1/products?q=(product_class eq \"Product_Collection\")&limit=5000"`
-Dormancy proxy = last registry label ingestion date (ops:Label_File_Info.creation_date_time), else latest label modification_date.
-**Proxy limitation, stated:** this measures when the registry last *touched* a collection's metadata, not whether the underlying instrument data is current. Dormant metadata is the correct object for an anomaly-mining sweep — nobody has re-read it lately.
+**The original 57-year dormancy ranking is withdrawn.** The 2026-12-18 snapshot gave exactly `1970-01-01T00:00:00Z` as the label-file creation date for all 329 PDS_RMS rows. The fresh registry response reproduces the same exact-epoch cluster. For the Cassini VIMS Saturn raw collection, the same response lists observations in 2004–2017, label modification in 2020 and harvest in 2022. The Cassini UVIS cruise raw collection likewise has observations beginning in 1999, label modification in May 2026 and harvest in October 2026. The epoch value is not a credible creation date for those labels. The underlying cause of the epoch value was not established.[1]
 
-## Results
-| Dormancy | Collections (of 4138) |
-|---|---|
-| median age of last registry touch | **2.7 years** |
-| > 5 years untouched | **1165 (28.2%)** |
-| > 10 years | **352 (8.5%)** |
-| > 15 years | **329** |
-| > 20 years | **329** |
-| > 25 years | **329** |
+## Corrected counts
 
-**By node (n, dated, oldest touch):** PDS_PPI: 1131 / 1131 / 8y · PDS_GEO: 1072 / 1072 / 10y · PDS_SBN: 812 / 812 / 11y · PDS_ATM: 470 / 470 / 12y · PDS_RMS: 329 / 329 / 57y · PDS_IMG: 172 / 172 / 4y · PSA: 78 / 78 / 3y · PDS_NAIF: 42 / 42 / 5y · PDS_ENG: 32 / 32 / 6y
+| Snapshot and method | Registry rows | Median years | >5 years | >10 years | >15 years | >25 years |
+|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-18, originally published (withdrawn) | 4,138 | 2.7 | 1,165 | 352 | 329 | 329 |
+| 2026-12-18, corrected | 4,138 | 2.643 | 1,112 | 23 | 0 | 0 |
+| 2026-12-30, corrected [1] | 4,234 | 2.516 | 1,114 | 23 | 0 | 0 |
 
-## Fifteen deepest dormant collections (re-analysis candidates)
-1. **57y** · PDS_RMS · Context Collection for the Cassini UVIS EUV/FUV Observations from the Cruise to Saturn · `urn:nasa:pds:cassini_uvis_euvfuv_cruise:context::1.0`
-2. **57y** · PDS_RMS · Raw Data Collection for the Cassini UVIS EUV/FUV Observations from the Cruise to Saturn · `urn:nasa:pds:cassini_uvis_euvfuv_cruise:data_raw::1.0`
-3. **57y** · PDS_RMS · Browse Collection for the Raw Cassini UVIS EUV/FUV Observations from the Cruise to Saturn · `urn:nasa:pds:cassini_uvis_euvfuv_cruise:browse_raw::1.0`
-4. **57y** · PDS_RMS · Raw Data Collection for the Cassini VIMS Observations from from the Saturn Tour · `urn:nasa:pds:cassini_vims_saturn:data_raw::1.0`
-5. **57y** · PDS_RMS · Document Collection for the Cassini VIMS Observations from the Saturn Tour · `urn:nasa:pds:cassini_vims_saturn:document::1.0`
-6. **57y** · PDS_RMS · Document Collection for Uranus System Occultation of Star u0201 (UCAC2 27214859) Observed from the P · `urn:nasa:pds:uranus_occ_u0201_palomar_508cm:document::1.0`
-7. **57y** · PDS_RMS · Context Collection for Uranus System Occultation of Star u102b (UCAC2 22794648) Observed from the IR · `urn:nasa:pds:uranus_occ_u102b_irtf_320cm:context::1.0`
-8. **57y** · PDS_RMS · XML Schema Collection for Uranus System Occultation of Star u102b (UCAC2 22794648) Observed from the · `urn:nasa:pds:uranus_occ_u102b_irtf_320cm:xml_schema::1.0`
-9. **57y** · PDS_RMS · Document Collection for Uranus System Occultation of Star u103 (UCAC2 22794421) Observed from the Pa · `urn:nasa:pds:uranus_occ_u103_palomar_508cm:document::1.0`
-10. **57y** · PDS_RMS · Document Collection for Uranus System Occultation of Star u12 (UCAC2 25096598) Observed from the ESO · `urn:nasa:pds:uranus_occ_u12_eso_360cm:document::1.0`
-11. **57y** · PDS_RMS · Data Collection for Uranus System Occultation of Star u12 (UCAC2 25096598) Observed from the LCO 250 · `urn:nasa:pds:uranus_occ_u12_lco_250cm:data::1.0`
-12. **57y** · PDS_RMS · XML Schema Collection for Uranus System Occultation of Star u12 (UCAC2 25096598) Observed from the L · `urn:nasa:pds:uranus_occ_u12_lco_250cm:xml_schema::1.0`
-13. **57y** · PDS_RMS · Document Collection for Uranus System Occultation of Star u137 (UCAC3 141-413386) Observed from the  · `urn:nasa:pds:uranus_occ_u137_irtf_320cm:document::1.0`
-14. **57y** · PDS_RMS · XML Schema Collection for Uranus System Occultation of Star u137 (UCAC3 141-413386) Observed from th · `urn:nasa:pds:uranus_occ_u137_irtf_320cm:xml_schema::1.0`
-15. **57y** · PDS_RMS · Browse Collection for Uranus System Occultation of Star u149 (2MASS 20462044-1838345) Observed from  · `urn:nasa:pds:uranus_occ_u149_lowell_180cm:browse::1.0`
+The 2026-12-30 response (HTTP 200; fetched `2026-12-30T15:51:51Z`) contained all 4,234 reported rows, representing 4,218 distinct LIDVIDs (logical identifier plus version). The historical 4,138 rows represent 4,122 distinct LIDVIDs. Both snapshots have 16 identifiers listed twice; rows are retained because duplicate listings can carry different label metadata. The identifier-set comparison found 102 newly listed and six no longer listed; these are registry listing changes, not proof of data creation or deletion.[1]
 
-## Failure conditions (stapled before publication)
-1. Registry reindex shifts ingestion dates → re-run regenerates this census; deltas only.
-2. The proxy overstates dormancy for collections whose DATA was updated under an unchanged label — per-product date sweep is the tranche-2 upgrade.
-3. Snapshot semantics: this is a 2026-12-18 census, not a standing truth.
+## Method and limits
 
-## The cross-challenge line this closes
-The Genesis Mission's constraint stack (power, water, materials, crews) already established that the hard part is not model quality. This census adds the data layer: **352 collections (8.5% of the PDS collection layer) have not been registry-touched in over a decade** — decades of instrument time nobody's model has revisited. Dormancy is a queue, like the grid queues. The missions already paid for these observations.
+For each row, use `ops:Label_File_Info.ops:creation_date_time` unless missing or exactly Unix epoch. Then use the latest `pds:Modification_Detail.pds:modification_date` if present and not epoch. All 329 epoch rows in each snapshot had a usable fallback. Divide elapsed time by 365.25 days and apply strict cutoffs before rounding. The old report counted already rounded ages; applying the new strict cutoff without the epoch fix reproduces the original >10-year count and yields 1,166 instead of 1,165 at >5 years.
 
-*Walk good. Burn small. Keep the receipts.* 𐤉𐤄𐤅𐤄 ⧢ ⦟ ⧢ ⥋
+These are **label ages**, not last registry touch, last download, scientific use, or evidence that nobody revisited an archive. Harvest timestamps are separate and are retained as evidence, not used for this proxy. The former 15-item candidate ranking had no valid age basis. A product-level inventory and version comparison would address version activity, but even that would not measure analysis or readership.
+
+`data.json` includes both timestamped inputs in compact row form, exact old and corrected aggregates, source URL and response checksum, identifier-set differences, and the two Cassini counterexamples. The query can be rerun with `curl -fsSL -A 'Mozilla/5.0'` against [1]; compare only timestamped snapshots.
+
+## Sources
+
+[1] https://pds.mcp.nasa.gov/api/search/1/products?q=%28product_class+eq+%22Product_Collection%22%29&limit=5500 — NASA PDS Registry — Product_Collection query
